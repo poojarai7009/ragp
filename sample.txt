@@ -1,0 +1,2 @@
+IIT Kanpur library allows students to borrow up to 5 books.
+Books can be renewed after 14 days.
